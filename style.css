@@ -31,3 +31,5 @@ body.only-owned .sec.none,body.only-missing .sec.complete{display:none}
 align-items:center;color:var(--text)}.member img{width:48px;height:48px;border-radius:50%}
 .member div{flex:1}.member .bar{margin-top:6px}
 footer{margin-top:40px;color:var(--dim);font-size:13px}
+.badges{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}.badges span{border:2px solid var(--line);
+border-radius:14px;padding:2px 10px;font-size:13px;background:var(--card)}
